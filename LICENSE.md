@@ -1,6 +1,5 @@
 # 素材使用声明 / Asset Usage Notice
 
-- 投稿者 / Contributor: YaKun9
 - 宠物 / Pet: 流萤·春日手信 / Firefly · Spring Missive
 - 创作 / Artwork: 2026-10-07，AI 辅助创作的同人 Q 版宠物 / AI-assisted fan-made chibi pet
 - 来源 / Based on: 《崩坏：星穹铁道》流萤「春日手信」时装 / Firefly's Spring Missive outfit from *Honkai: Star Rail*
