@@ -34,8 +34,7 @@ pets/
 ```
 
 ## 署名与使用范围
-
-- 原始桌宠素材来自 **YaKun9**。精修版沿用原作者的素材使用声明。 [原始发布页](https://github.com/YaKun9/codex-pets/tree/main/honkai-star-rail-firefly-spring-missive) · [素材使用声明](LICENSE.md)
+[素材使用声明](LICENSE.md)
 - 在适用法律和相关权利人规则允许的范围内，可非商业下载、使用、修改与分享。再分享时请保留 `LICENSE.md`、来源及署名。素材不得商用、出售、付费分发或转授权。
 
 ## 免责声明
